@@ -1,0 +1,19 @@
+{
+	"nodes":[
+		{"id":"ko","type":"file","file":"02 - Knowledge Objects/KO-001 - From Knowledge Management to AI Knowledge Engine.md","x":600,"y":-380,"width":500,"height":260,"color":"6"},
+		{"id":"raw","type":"file","file":"00 - Inbox/Knowledge and AI - Raw Note.md","x":-480,"y":-380,"width":440,"height":260,"color":"2"},
+		{"id":"km","type":"file","file":"01 - Concepts/Knowledge Management.md","subpath":"#Definition","x":0,"y":100,"width":420,"height":290,"color":"5"},
+		{"id":"ke","type":"file","file":"01 - Concepts/Knowledge Engineering.md","subpath":"#Definition","x":560,"y":100,"width":420,"height":290,"color":"5"},
+		{"id":"kg","type":"file","file":"01 - Concepts/Knowledge Graph.md","subpath":"#Definition","x":1120,"y":100,"width":420,"height":290,"color":"5"},
+		{"id":"ai","type":"file","file":"01 - Concepts/AI Knowledge Engine.md","subpath":"#Definition","x":560,"y":650,"width":420,"height":290,"color":"5"}
+	],
+	"edges":[
+		{"id":"origin","fromNode":"ko","fromSide":"left","toNode":"raw","toSide":"right","color":"2","label":"source"},
+		{"id":"r1","fromNode":"km","fromSide":"right","toNode":"ke","toSide":"left","color":"4","label":"provides_knowledge_to"},
+		{"id":"r2","fromNode":"ke","fromSide":"right","toNode":"kg","toSide":"left","color":"4","label":"can_construct"},
+		{"id":"r3","fromNode":"ke","fromSide":"bottom","toNode":"ai","toSide":"top","color":"4","label":"supports"},
+		{"id":"r4","fromNode":"kg","fromSide":"bottom","toNode":"ai","toSide":"right","color":"4","label":"can_supply_structured_knowledge_to"},
+		{"id":"r5","fromNode":"ai","fromSide":"left","toNode":"km","toSide":"bottom","color":"4","label":"can_use_knowledge_from"},
+		{"id":"overview","fromNode":"ko","fromSide":"bottom","toNode":"ke","toSide":"top","label":"includes this concept"}
+	]
+}
