@@ -31,4 +31,14 @@ The two index notes in **06 - Indexes** include static links. To run the live ta
 
 The package illustrates a model under review. The vocabulary and examples are proposals. The metadata version does not freeze embedded content. Preserve a release snapshot to reproduce an earlier state.
 
+## License
+
+This project is licensed under the
+Creative Commons Attribution 4.0 International (CC BY 4.0).
+
+You are free to share and adapt the materials,
+provided appropriate credit is given.
+
+License: https://creativecommons.org/licenses/by/4.0/
+
 [Earlier article](https://www.linkedin.com/pulse/beyond-product-reviews-knowledge-engineering-farahnaz-yazdani-stwwe/) · [Properties](https://obsidian.md/help/properties) · [Embeds](https://obsidian.md/help/embeds) · [Dataview](https://blacksmithgu.github.io/obsidian-dataview/)
